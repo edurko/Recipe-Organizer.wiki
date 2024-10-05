@@ -1,53 +1,30 @@
-Functional Requirements
-User Authentication
+### Functional Requirements
 
-User Registration:
-Users can create an account using email and password.
+1. **User Authentication**
+* **User Registration:** Users can create an account using email and password.
 Social media login options (e.g., Google, Facebook) are available.
-User Login/Logout:
-Users can securely log in and log out of their accounts.
-Profile Management:
-Users can update their profile details (e.g., name, email, password).
-Recipe Management
+* **User Login/Logout:** Users can securely log in and log out of their accounts.
+* **Profile Management:** Users can update their profile details (e.g., name, email, password).
 
-Create Recipe:
-Users can create new recipes by entering ingredients, instructions, and cooking time.
-Users can upload images of the dish.
-Edit Recipe:
-Users can edit their previously created recipes.
-Delete Recipe:
-Users can delete their recipes, removing them from the application permanently.
-Recipe Categorization
+2. **Recipe Management**
+* **Create Recipe:** Users can create new recipes by entering ingredients, instructions, and cooking time. Users can upload images of the dish.
+* **Edit Recipe:** Users can edit their previously created recipes.
+* **Delete Recipe:** Users can delete their recipes, removing them from the application permanently.
 
-Create Categories:
-Users can create custom recipe categories (e.g., breakfast, lunch, desserts).
-Assign Recipes to Categories:
-Users can assign their recipes to one or more categories.
-View Recipes by Category:
-Users can view and filter recipes by their assigned categories.
-Meal Planning
+3. **Recipe Categorization**
+* **Create Categories:** Users can create custom recipe categories (e.g., breakfast, lunch, desserts).
+* **Assign Recipes to Categories:** Users can assign their recipes to one or more categories.
+* **View Recipes by Category:** Users can view and filter recipes by their assigned categories.
 
-Weekly Meal Planner:
-Users can add recipes to a weekly meal planner using drag-and-drop functionality.
-Grocery List Generation:
-The system can automatically generate a grocery list based on the recipes selected for the week.
-Search and Filter
+4. **Meal Planning**
+* **Grocery List Generation:** The system can automatically generate a grocery list based on the recipes selected for the week.
 
-Recipe Search:
-Users can search for recipes by name or ingredients.
-Advanced Filtering:
-Users can filter recipes based on cooking time, dietary preferences, or categories.
-Recipe Sharing (Optional, if scope permits)
+5. **Search and Filter**
+* **Recipe Search:** Users can search for recipes by name or ingredients.
+* **Advanced Filtering:** Users can filter recipes based on cooking time, dietary preferences, or categories.
 
-Share Recipes:
-Users can share recipes via social media, email, or a link.
-Export Recipes:
-Users can export recipes to PDF or other formats.
-User Preferences (Optional)
+### Non-Functional Requirements
 
-Dietary Preferences:
-Users can set dietary preferences (e.g., vegetarian, vegan, gluten-free) and filter recipes accordingly.
-Non-Functional Requirements
 Performance
 
 The application must load pages and display recipes within 2 seconds under normal usage conditions.
