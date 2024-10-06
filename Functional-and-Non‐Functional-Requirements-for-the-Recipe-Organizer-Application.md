@@ -17,6 +17,7 @@
 > * **View Recipes by Category:** Users can view and filter recipes by their assigned categories.
 
 > 4. **Meal Planning**
+> * **Weekly Meal Planner:** Users can add recipes to a weekly meal planner using drag-and-drop functionality.
 > * **Grocery List Generation:** The system can automatically generate a grocery list based on the recipes selected for the week.
 
 > 5. **Search and Filter**
@@ -46,10 +47,6 @@
 > The application must support mobile and desktop platforms (responsive design).
 > Clear and concise error messages should be displayed for incorrect inputs or failed actions.
 
-> 5. **Reliability**
-> The system should have 99.9% uptime to ensure that users can access their recipes and meal plans at any time.
-> Automatic data backups should occur daily to prevent data loss.
-
 > 6. **Maintainability**
 > The system must follow a modular design to facilitate easy updates and changes.
 > The codebase should be well-documented, allowing future developers to maintain and enhance the application.
@@ -63,9 +60,5 @@
 > The application should comply with relevant data privacy regulations, such as GDPR, to ensure user data is handled appropriately.
 > All third-party integrations (e.g., social media login) must adhere to their respective API policies.
 
-> 9. **Accessibility**
-> The application should meet accessibility standards (e.g., WCAG 2.1) to ensure it is usable by individuals with disabilities.
-> The application should support screen readers and have appropriate contrast ratios for users with visual impairments.
-
-> 10. **Localization (Optional)**
+> 10. **Localization**
 > The system should support multiple languages and allow users to switch between different language options easily.
