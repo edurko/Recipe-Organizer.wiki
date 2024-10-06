@@ -47,18 +47,18 @@
 > The application must support mobile and desktop platforms (responsive design).
 > Clear and concise error messages should be displayed for incorrect inputs or failed actions.
 
-> 6. **Maintainability**
+> 5. **Maintainability**
 > The system must follow a modular design to facilitate easy updates and changes.
 > The codebase should be well-documented, allowing future developers to maintain and enhance the application.
 > Automated tests should be used to ensure that new updates do not introduce regressions.
 
-> 7. **Data Storage**
+> 6. **Data Storage**
 > The system must be able to store at least 10,000 recipes, including ingredients, images, and instructions.
 > User data, including recipes, meal plans, and grocery lists, should be backed up regularly.
 
-> 8. **Compliance**
+> 7. **Compliance**
 > The application should comply with relevant data privacy regulations, such as GDPR, to ensure user data is handled appropriately.
 > All third-party integrations (e.g., social media login) must adhere to their respective API policies.
 
-> 10. **Localization**
+> 8. **Localization**
 > The system should support multiple languages and allow users to switch between different language options easily.
