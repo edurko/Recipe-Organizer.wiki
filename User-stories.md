@@ -70,31 +70,31 @@ _3. As a user, I want to edit or delete categories, so that I can adjust how my 
 
 1. As a user, I want to generate a grocery list from selected recipes, so that I can easily shop for the required ingredients.
 
-**Acceptance Criteria:**
-* Users can select multiple recipes.
-* The system automatically compiles a list of ingredients from the selected recipes.
-* Users can view, edit, and customize the grocery list before finalizing it.
+> **Acceptance Criteria:**
+> * Users can select multiple recipes.
+> * The system automatically compiles a list of ingredients from the selected recipes.
+> * Users can view, edit, and customize the grocery list before finalizing it.
 
 _2. As a user, I want the grocery list to consolidate duplicate ingredients, so that I can avoid buying the same item multiple times._
 
-**Acceptance Criteria:**
-* The system consolidates ingredients from different recipes (e.g., "1 cup of flour" and "2 cups of flour" become "3 cups of flour").
-* The grocery list displays the total quantity of each ingredient.
-* Users can manually adjust quantities if needed.
+> **Acceptance Criteria:**
+> * The system consolidates ingredients from different recipes (e.g., "1 cup of flour" and "2 cups of flour" become "3 cups of flour").
+> * The grocery list displays the total quantity of each ingredient.
+> * Users can manually adjust quantities if needed.
 
 _3. As a user, I want to add extra items to my grocery list manually, so that I can include non-recipe-related products._
 
-**Acceptance Criteria:**
-* Users can add custom items to the grocery list.
-* The custom items are categorized in the grocery list (or users can assign categories).
-* Custom items can be edited or removed before finalizing the list.
+> **Acceptance Criteria:**
+> * Users can add custom items to the grocery list.
+> * The custom items are categorized in the grocery list (or users can assign categories).
+> * Custom items can be edited or removed before finalizing the list.
 
 _4. As a user, I want to check off items on my grocery list as I shop, so that I can track what I’ve already purchased._
 
-**Acceptance Criteria:**
-* Users can mark items as "checked" once purchased.
-* Checked items are moved to a "purchased" section or crossed off.
-* Users can undo the check-off if needed.
+> **Acceptance Criteria:**
+> * Users can mark items as "checked" once purchased.
+> * Checked items are moved to a "purchased" section or crossed off.
+> * Users can undo the check-off if needed.
 
 ### Search and Filter
 _1. As a user, I want to search for recipes by ingredients/recipe name so that I can find recipes that use what I have on hand._
